@@ -1,12 +1,12 @@
 # This file is written by scripts/update-cask.sh in jklaiber/kachel. Don't edit.
 cask "kachel" do
-  version "0.1.40"
-  sha256 "f26444d6af6497ee88e8bc344bb84f3597f16b0d004813f3d334abfe1a2baeaa"
+  version "0.1.41"
+  sha256 "ab8f84c91ba6f7041122d4718935675813fe32c40f3cb5df7657b48947cd091e"
 
   url "https://github.com/jklaiber/kachel/releases/download/v#{version}/Kachel-#{version}.zip"
   name "Kachel"
   desc "Tiling window manager with xmonad's workspace model"
-  homepage "https://github.com/jklaiber/kachel"
+  homepage "https://kachel.app/"
 
   depends_on macos: :tahoe
 
