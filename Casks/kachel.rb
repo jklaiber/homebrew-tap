@@ -1,7 +1,7 @@
 # This file is written by scripts/update-cask.sh in jklaiber/kachel. Don't edit.
 cask "kachel" do
-  version "0.1.46"
-  sha256 "293c9f56cb49e53103484da318fd3cef4e5ce787ee30be464187f4d868bb6c0f"
+  version "0.1.47"
+  sha256 "f824993d789c46e7d0851af3b82c83be04f33137f2d593fdd80df31a29b7d976"
 
   url "https://github.com/jklaiber/kachel/releases/download/v#{version}/Kachel-#{version}.zip"
   name "Kachel"
